@@ -1,6 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/SINTEF/thermopack/wiki/)
+* [Phase flags](https://github.com/SINTEF/thermopack/Phase-flags/)
 
 **Fluid names in Thermopack**
 
