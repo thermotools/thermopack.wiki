@@ -3,9 +3,10 @@
 * [Home](https://github.com/SINTEF/thermopack/wiki/)
 * [Phase flags](https://github.com/SINTEF/thermopack/wiki/Phase-flags)
 
-**Fluid names in Thermopack**
+**Fluids in Thermopack**
 
 * [Fluid names](https://github.com/SINTEF/thermopack/wiki/Component-name-mapping)
+* [Modifying fluid data](https://github.com/SINTEF/thermopack/wiki/Component-data)
 
 **Equations of state**
 
