@@ -34,8 +34,8 @@
 
 * van der Waals
 * Huron-Vidal/NRTL
-* [UNIFAC.pdf](https://github.com/SINTEF/thermopack/tree/main/doc/memo/UNIFAC/unifac.pdf)
-* [WongSandler.pdf](https://github.com/SINTEF/thermopack/tree/main/doc/memo/WongSandler/wongsandler.pdf)
+* [UNIFAC.pdf](https://github.com/thermotools/thermopack/tree/main/doc/memo/UNIFAC/unifac.pdf)
+* [WongSandler.pdf](https://github.com/thermotools/thermopack/tree/main/doc/memo/WongSandler/wongsandler.pdf)
 
 &nbsp;
 
