@@ -3,6 +3,12 @@
 * [Home](https://github.com/thermotools/thermopack/wiki/)
 * [Phase flags](https://github.com/thermotools/thermopack/wiki/Phase-flags)
 
+**Getting started**
+
+* [Initialising](https://github.com/thermotools/thermopack/wiki/Getting-started#initialising-an-equation-of-state)
+* [Property calculations](https://github.com/thermotools/thermopack/wiki/Getting-started#doing-calculations)
+* [Phase equilibria](https://github.com/thermotools/thermopack/wiki/Getting-started#phase-diagrams-and-equilibria)
+
 **Fluids in Thermopack**
 
 * [Fluid names](https://github.com/thermotools/thermopack/wiki/Component-name-mapping)
