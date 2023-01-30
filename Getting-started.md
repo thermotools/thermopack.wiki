@@ -38,7 +38,7 @@ pr_cpa = cpa('ACETONE,HEX1OL,CYCLOHEX') # PR-CPA EoS for acetone/hexanol/cyclohe
 Several multiparameter EoS's can interfaced through the `multiparameter.multiparam` class. The available multiparameter EoS's are NIST-MEOS, MBWR16 and MBWR32. These are initialized as
 ```Python
 from thermopack.multiparameter import multiparam
-nist = multiparam('C3', 'NIST_MEOS') # NIST-MEOS EoS for CO2
+nist = multiparam('C3', 'NIST_MEOS') # NIST-MEOS EoS for propane
 mbwr16 = multiparam('C1', 'MBWR16') # MBWR16 EoS for methane
 mbwr32 = multiparam('C2', 'MBWR32') # MBWR32 EoS for ethane
 ```
