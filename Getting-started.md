@@ -1,4 +1,3 @@
-## Getting started
 This is a very short introduction to thermopack. Once you've gotten started, we recomend a look at the [Examples](https://github.com/thermotools/thermopack/tree/main/addon/pyExamples) in the GitHub repo.
 
 An EoS is initialized by passing in the fluid identifiers of the mixture, for example
