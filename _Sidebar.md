@@ -8,6 +8,8 @@
 * [Initialising](https://github.com/thermotools/thermopack/wiki/Getting-started#initialising-an-equation-of-state)
 * [Property calculations](https://github.com/thermotools/thermopack/wiki/Getting-started#doing-calculations)
 * [Phase equilibria](https://github.com/thermotools/thermopack/wiki/Getting-started#phase-diagrams-and-equilibria)
+* [Isopleths](https://github.com/thermotools/thermopack/wiki/Getting-started#isopleths)
+* [Critical point](https://github.com/thermotools/thermopack/wiki/Getting-started#critical-point)
 
 **Fluids in Thermopack**
 
