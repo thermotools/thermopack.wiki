@@ -137,6 +137,8 @@ plt.ylabel('Pressure [Pa]') # The third element in each tuple is the pressure al
 plt.xlabel('Molar composition')
 ```
 
+### Dew- and bubble points
+
 We can also compute the bubble-temperature, pressure etc. directly using the methods `bubble_temperature(p, z)`, `bubble_pressure(T, z)`, `dew_temperature(p, z)` and `dew_pressure(T, z)`, where `z` is the composition of the mixture, as
 
 ```Python
