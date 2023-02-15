@@ -1,8 +1,6 @@
 # Phase flags in thermopack
 
-The phase keys are defined in src/thermopack_constants.f90. The phase
-identifiers in the python interface includes a leading i, e.g. iLIQPH
-for LIQPH.
+The phase keys are defined in src/thermopack_constants.f90, and are stored as attributes of the `thermo` class. That is, the phase flag for liquid (1) can be accessed as `eos.LIQPH` from any equation of state object. See [Getting started](https://github.com/thermotools/thermopack/wiki/Getting-started) for an introduction on how to initialise an equation of state.
 
 | Phase           | Value  | Code name  | Description |
 | --------------- | ------ | ---------- | ----------- |
