@@ -19,6 +19,10 @@
 * [Fluid names](https://github.com/thermotools/thermopack/wiki/Component-name-mapping)
 * [Modifying fluid data](https://github.com/thermotools/thermopack/wiki/Component-data)
 
+**Comprehensive method documentation**
+
+* [`thermo` - The core of the Python interface](https://github.com/thermotools/thermopack/wiki/Methods-in-the-thermo-class)
+
 **Equations of state**
 
 * [Cubic](https://github.com/thermotools/thermopack/wiki/Cubic-equations-of-state)
