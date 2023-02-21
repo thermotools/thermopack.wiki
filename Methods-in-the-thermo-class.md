@@ -1,4 +1,14 @@
+<!--- 
+Generated at: 2023-02-21T19:49:05.079900
+This is an auto-generated file, generated using the script at thermopack/addon/pyUtils/docs/markdown_from_docstrings.py
+The file is created by parsing the docstrings of the methods in the 
+thermo class. For instructions on how to use the parser routines, see the
+file thermopack/addon/pyUtils/docs/markdown_from_docstrings.py--->
+
 # Methods in the thermo class (`thermo.py`)
+
+The `thermo` class, found in `addon/pycThermopack/thermo.py`, is the core of the ThermoPack Python interface. All equation of state classes inherit from `thermo`. This is the class that contains the interface to all practical calculations that can be done from the python-side of ThermoPack. Derived classes only implement specific functions for parameter handling etc.
+
 ## Table of contents
   * [TV-property interfaces](#TV-property-interfaces)
     * [chemical_potential_tv](#chemical_potential_tvself-temp-volume-n-dmudtNone-dmudvNone-dmudnNone-property_flagIR)
