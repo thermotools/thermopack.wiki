@@ -3,21 +3,27 @@
 * [Home](https://github.com/thermotools/thermopack/wiki/)
 * [Phase flags](https://github.com/thermotools/thermopack/wiki/Phase-flags)
 
-**Getting started**
-
-* [Initialising](https://github.com/thermotools/thermopack/wiki/Getting-started#initialising-an-equation-of-state)
-* [Property calculations](https://github.com/thermotools/thermopack/wiki/Getting-started#doing-calculations)
-* [Phase equilibria](https://github.com/thermotools/thermopack/wiki/Getting-started#phase-diagrams-and-equilibria)
-   * [Flash calculations](https://github.com/thermotools/thermopack/wiki/Getting-started#flash-calculations)
-   * [Phase envelopes](https://github.com/thermotools/thermopack/wiki/Getting-started#phase-envelopes)
-   * [Dew- and bubble points](https://github.com/thermotools/thermopack/wiki/Getting-started#dew--and-bubble-points)
-* [Isopleths](https://github.com/thermotools/thermopack/wiki/Getting-started#isopleths)
-* [Critical point](https://github.com/thermotools/thermopack/wiki/Getting-started#critical-point)
-
 **Fluids in Thermopack**
 
 * [Fluid names](https://github.com/thermotools/thermopack/wiki/Component-name-mapping)
 * [Modifying fluid data](https://github.com/thermotools/thermopack/wiki/Component-data)
+
+**Getting started**
+
+* [Python](https://github.com/thermotools/thermopack/wiki/Getting-started)
+   * [Initialising](https://github.com/thermotools/thermopack/wiki/Getting-started#initialising-an-equation-of-state)
+   * [Property calculations](https://github.com/thermotools/thermopack/wiki/Getting-started#doing-calculations)
+   * [Phase equilibria](https://github.com/thermotools/thermopack/wiki/Getting-started#phase-diagrams-and-equilibria)
+      * [Flash calculations](https://github.com/thermotools/thermopack/wiki/Getting-started#flash-calculations)
+      * [Phase envelopes](https://github.com/thermotools/thermopack/wiki/Getting-started#phase-envelopes)
+      * [Dew- and bubble points](https://github.com/thermotools/thermopack/wiki/Getting-started#dew--and-bubble-points)
+   * [Isopleths](https://github.com/thermotools/thermopack/wiki/Getting-started#isopleths)
+   * [Critical point](https://github.com/thermotools/thermopack/wiki/Getting-started#critical-point)
+
+**Advanced Usage**
+
+* [Python](https://github.com/thermotools/thermopack/wiki/Advanced-usage#more-advanced-usage---python)
+   * [Interaction parameters](https://github.com/thermotools/thermopack/wiki/Advanced-usage#interaction-parameters)
 
 **Comprehensive method documentation**
 
