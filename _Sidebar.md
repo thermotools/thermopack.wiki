@@ -2,11 +2,7 @@
 
 * [Home](https://github.com/thermotools/thermopack/wiki/)
 * [Phase flags](https://github.com/thermotools/thermopack/wiki/Phase-flags)
-
-**Fluids in Thermopack**
-
 * [Fluid names](https://github.com/thermotools/thermopack/wiki/Component-name-mapping)
-* [Modifying fluid data](https://github.com/thermotools/thermopack/wiki/Component-data)
 
 **Getting started**
 
@@ -22,6 +18,7 @@
 
 **Advanced Usage**
 
+* [Modifying fluid data](https://github.com/thermotools/thermopack/wiki/Component-data)
 * [Python](https://github.com/thermotools/thermopack/wiki/Advanced-usage#more-advanced-usage---python)
    * [Interaction parameters](https://github.com/thermotools/thermopack/wiki/Advanced-usage#interaction-parameters)
 
