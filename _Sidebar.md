@@ -21,6 +21,7 @@
 * [Modifying fluid data](https://github.com/thermotools/thermopack/wiki/Component-data)
 * [Python](https://github.com/thermotools/thermopack/wiki/Advanced-usage#more-advanced-usage---python)
    * [Interaction parameters](https://github.com/thermotools/thermopack/wiki/Advanced-usage#interaction-parameters)
+   * [The different property interfaces](https://github.com/thermotools/thermopack/wiki/Advanced-usage#the-different-property-interfaces-tv--tp--and-tvp-)
 
 **Comprehensive method documentation**
 
