@@ -13,7 +13,7 @@
       * [Flash calculations](https://github.com/thermotools/thermopack/wiki/Getting-started#flash-calculations)
       * [Phase envelopes](https://github.com/thermotools/thermopack/wiki/Getting-started#phase-envelopes)
       * [Dew- and bubble points](https://github.com/thermotools/thermopack/wiki/Getting-started#dew--and-bubble-points)
-   * [Isopleths](https://github.com/thermotools/thermopack/wiki/Getting-started#isopleths)
+   * [Isolines](https://github.com/thermotools/thermopack/wiki/Getting-started#isopleths)
    * [Critical point](https://github.com/thermotools/thermopack/wiki/Getting-started#critical-point)
 
 **Advanced Usage**
