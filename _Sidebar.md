@@ -28,6 +28,7 @@
 * [`thermo` - The core of the Python interface](https://github.com/thermotools/thermopack/wiki/Methods-in-the-thermo-class)
 * [`saft` - Abstract parent of SAFT type Equations](https://github.com/thermotools/thermopack/wiki/Methods-in-the-saft-class)
    * [`saftvrmie` - The SAFT-VR Mie EoS](https://github.com/thermotools/thermopack/wiki/SAFT-VR-Mie-methods)
+   * [`saftvrqmie` - The SAFT-VRQ Mie EoS](https://github.com/thermotools/thermopack/wiki/SAFT-VRQ-Mie-methods)
 
 **Equations of state**
 
