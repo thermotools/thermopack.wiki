@@ -26,6 +26,7 @@
 **Comprehensive method documentation**
 
 * [`thermo` - The core of the Python interface](https://github.com/thermotools/thermopack/wiki/Methods-in-the-thermo-class)
+* [`saft` - Abstract parent of SAFT type Equations](https://github.com/thermotools/thermopack/wiki/Methods-in-the-saft-class)
 
 **Equations of state**
 
