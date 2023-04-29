@@ -58,14 +58,12 @@ The reduced temperature used in the correlations is  defined as
 $$ \tau = \frac{T}{T_{\rm{reducing}}}. $$
 
 The last character in the correlation string defines how the reducing pressure combines with $\sigma$ to give the melting/sublimation pressure, 
-\begin{equation}
-p(\sigma) = p_{\rm{reducing}} \times
+$$ p(\sigma) = p_{\rm{reducing}} \times
 \begin{cases} 
-\sigma & \text{correlation is XX-1} \\\
-\exp(\sigma)  & \text{correlation is XX-2}\\\
+\sigma & \text{correlation is XX-1} \\\\
+\exp(\sigma)  & \text{correlation is XX-2}\\\\
 \exp(\frac{\sigma}{\tau})  & \text{correlation is XX-3}
-\end{cases}
-\end{equation}
+\end{cases}$$
 
 For the melting curve calculation $\sigma$ is calculated from 
 $$ \sigma_{\rm{melt}} = \sum_{i=1}^{n_1} a_i \tau^{c_i}  + \sum_{j=1}^{n_2} a_j (\tau-1)^{c_j} + \sum_{k=1}^{n_3} a_k (\ln \tau)^{c_k} + \sum_{l=1}^{n_4} a_l (\tau^{c_l} - 1)  $$
