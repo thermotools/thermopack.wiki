@@ -55,9 +55,11 @@ Ideal gas heat capacity correlations, and the corresponding keys used in the flu
 $T_{\rm{reducing}} (K), p_{\rm{reducing}} (Pa), \mathbf{a}, \mathbf{c}, n, n_1, n_2$ and $n_3$ are read from the `<fluid\>.json` file, while $n_4 = n-n_1- n_2-n_3$. Currently  a maximum of 6 paramaters can be given, $n \leq 6$. The correlation type is defined by a four character string with the format **XX-X**, where **ML-X** and **SL-X** are the default melting curve ($\sigma_{\rm{melt}}$) and sublimation curve ($\sigma_{\rm{sub}}$) correlations, respectively. See the `Methane.json` file for an working example of both the *melting_curve* and *sublimation_curve* parameters.
 
 The reduced temperature used in the correlations is  defined as
+
 $$ \tau = \frac{T}{T_{\rm{reducing}}}. $$
 
-The last character in the correlation string defines how the reducing pressure combines with $\sigma$ to give the melting/sublimation pressure, 
+The last character in the correlation string defines how the reducing pressure combines with $\sigma$ to give the melting/sublimation pressure,
+
 $$ p(\sigma) = p_{\rm{reducing}} \times
 \begin{cases} 
 \sigma & \text{correlation is XX-1} \\\\
@@ -65,11 +67,14 @@ $$ p(\sigma) = p_{\rm{reducing}} \times
 \exp(\frac{\sigma}{\tau})  & \text{correlation is XX-3}
 \end{cases}$$
 
-For the melting curve calculation $\sigma$ is calculated from 
+For the melting curve calculation $\sigma$ is calculated from
+
 $$ \sigma_{\rm{melt}} = \sum_{i=1}^{n_1} a_i \tau^{c_i}  + \sum_{j=1}^{n_2} a_j (\tau-1)^{c_j} + \sum_{k=1}^{n_3} a_k (\ln \tau)^{c_k} + \sum_{l=1}^{n_4} a_l (\tau^{c_l} - 1)  $$
 
 For the sublimation curve calculation $\sigma$ is calculated from
+
 $$ \sigma_{\rm{sub}} = \sum_{i=1}^{n_1} a_i \tau^{c_i}  + \sum_{j=1}^{n_2} a_j (1-\tau)^{c_j} + \sum_{k=1}^{n_3} a_k (\ln \tau)^{c_k} + \sum_{l=1}^{n_4} a_l (\tau^{c_l} - 1)  $$
 
 The melting/sublimation curves can be scaled to match the saturation pressure at the triple temperature, $p_{\rm{sat}}(T_{\rm{triple}})$. The scaled pressure, $\tilde{p}(\sigma)$, is then calculated as
+
 $$ \tilde{p}(\sigma) = \frac{p_{\rm{sat}}(T_{\rm{triple}}) }{p(\sigma(T_{\rm{triple}}))} p(\sigma)$$
