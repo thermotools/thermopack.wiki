@@ -1,5 +1,5 @@
 <!--- 
-Generated at: 2023-05-11T11:22:33.447558
+Generated at: 2023-06-20T14:53:27.920130
 This is an auto-generated file, generated using the script at thermopack/addon/pyUtils/docs/markdown_from_docstrings.py
 The file is created by parsing the docstrings of the methods in the 
 thermo class. For instructions on how to use the parser routines, see the
@@ -7,7 +7,7 @@ file thermopack/addon/pyUtils/docs/markdown_from_docstrings.py--->
 
 # Methods in the thermo class (`thermo.py`)
 
-The `thermo` class, found in `addon/pycThermopack/thermo.py`, is the core of the ThermoPack Python interface. All equation of state classes inherit from `thermo`. This is the class that contains the interface to all practical calculations that can be done from the python-side of ThermoPack. Derived classes only implement specific functions for parameter handling etc.
+The `thermo` class, found in `addon/pycThermopack/thermopack/thermo.py`, is the core of the ThermoPack Python interface. All equation of state classes inherit from `thermo`. This is the class that contains the interface to all practical calculations that can be done from the python-side of ThermoPack. Derived classes only implement specific functions for parameter handling etc.
 
 ## Table of contents
   * [TV-property interfaces](#TV-property-interfaces)
@@ -18,6 +18,7 @@ The `thermo` class, found in `addon/pycThermopack/thermo.py`, is the core of the
     * [helmholtz_tv](#helmholtz_tvself-temp-volume-n-dadtNone-dadvNone-dadnNone-property_flagIR)
     * [internal_energy_tv](#internal_energy_tvself-temp-volume-n-dedtNone-dedvNone-dednNone-property_flagIR)
     * [pressure_tv](#pressure_tvself-temp-volume-n-dpdtNone-dpdvNone-dpdnNone-property_flagIR)
+    * [speed_of_sound_tv](#speed_of_sound_tvself-temp-volume-n)
   * [Tp-property interfaces](#Tp-property-interfaces)
     * [enthalpy](#enthalpyself-temp-press-x-phase-dhdtNone-dhdpNone-dhdnNone-residualFalse)
     * [entropy](#entropyself-temp-press-x-phase-dsdtNone-dsdpNone-dsdnNone-residualFalse)
@@ -74,7 +75,7 @@ The `thermo` class, found in `addon/pycThermopack/thermo.py`, is the core of the
     * [map_meta_isentrope](#map_meta_isentropeself-z-initial_pressure-entropy-minimum_pressure-n_max50)
     * [map_meta_isotherm](#map_meta_isothermself-temperature-z-phase-n50)
     * [spinodal](#spinodalself-z-initial_pressure1000000-initial_liquid_temperatureNone-dlnvNone-min_temperature_vaporNone)
-    * [spinodal_point](#spinodal_pointself-z-pressure-temperatureNone)
+    * [spinodal_point](#spinodal_pointself-z-pressure-phase-temperatureNone)
   * [Virial interfaces](#Virial-interfaces)
     * [binary_third_virial_matrix](#binary_third_virial_matrixself-temp)
     * [second_virial_matrix](#second_virial_matrixself-temp)
@@ -126,6 +127,7 @@ Computing properties as a function of temperature and volume. Derivatives return
     * [helmholtz_tv](#helmholtz_tvself-temp-volume-n-dadtNone-dadvNone-dadnNone-property_flagIR)
     * [internal_energy_tv](#internal_energy_tvself-temp-volume-n-dedtNone-dedvNone-dednNone-property_flagIR)
     * [pressure_tv](#pressure_tvself-temp-volume-n-dpdtNone-dpdvNone-dpdnNone-property_flagIR)
+    * [speed_of_sound_tv](#speed_of_sound_tvself-temp-volume-n)
 
 
 ### `chemical_potential_tv(self, temp, volume, n, dmudt=None, dmudv=None, dmudn=None, property_flag='IR')`
@@ -434,6 +436,33 @@ Calculate pressure given temperature, volume and mol numbers.
 &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;  Pressure (Pa)
 
 &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Optionally pressure differentials
+
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; 
+
+### `speed_of_sound_tv(self, temp, volume, n)`
+Calculate speed of sound for single phase fluid
+
+#### Args:
+
+&nbsp;&nbsp;&nbsp;&nbsp; **temp (float):** 
+
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;  Temperature (K)
+
+&nbsp;&nbsp;&nbsp;&nbsp; **volume (float):** 
+
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;  Volume (m3)
+
+&nbsp;&nbsp;&nbsp;&nbsp; **n (array_like):** 
+
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;  Mol numbers (mol)
+
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; 
+
+#### Returns:
+
+&nbsp;&nbsp;&nbsp;&nbsp; **float:** 
+
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;  Speed of sound (m/s)
 
 &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; 
 
@@ -2067,7 +2096,7 @@ Critical point solver.
     * [map_meta_isentrope](#map_meta_isentropeself-z-initial_pressure-entropy-minimum_pressure-n_max50)
     * [map_meta_isotherm](#map_meta_isothermself-temperature-z-phase-n50)
     * [spinodal](#spinodalself-z-initial_pressure1000000-initial_liquid_temperatureNone-dlnvNone-min_temperature_vaporNone)
-    * [spinodal_point](#spinodal_pointself-z-pressure-temperatureNone)
+    * [spinodal_point](#spinodal_pointself-z-pressure-phase-temperatureNone)
 
 
 ### `critical(self, n, temp=0.0, v=0.0, tol=1e-07, v_min=None)`
@@ -2384,7 +2413,7 @@ Trace spinodal curve
 
 &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; 
 
-### `spinodal_point(self, z, pressure, temperature=None)`
+### `spinodal_point(self, z, pressure, phase, temperature=None)`
 Solve for spinodal curve point. Not able to solve for points close to critical point. Solve for temperature if given, otherwise solve for pressure.
 
 #### Args:
@@ -2395,7 +2424,11 @@ Solve for spinodal curve point. Not able to solve for points close to critical p
 
 &nbsp;&nbsp;&nbsp;&nbsp; **pressure (float):** 
 
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;  Pressure (Pa).
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;  Pressure (Pa)
+
+&nbsp;&nbsp;&nbsp;&nbsp; **phase (int):** 
+
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;  Phase flag (VAPPH/LIQPH)
 
 &nbsp;&nbsp;&nbsp;&nbsp; **temperature (float, optional):** 
 
@@ -2998,4 +3031,3 @@ Initialize thermopack
 &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;  Supress messages during init?. Defaults to None.
 
 &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; 
-
