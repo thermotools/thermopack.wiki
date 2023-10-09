@@ -33,17 +33,17 @@
    * [`saftvrqmie` - The SAFT-VRQ Mie EoS](https://github.com/thermotools/thermopack/wiki/SAFT-VRQ-Mie-methods)
    * [`pcsaft` - The PC-SAFT EoS](https://github.com/thermotools/thermopack/wiki/PC-SAFT-methods)
 
-**Equations of state**
+* [Memos - On the details](https://thermotools.github.io/thermopack/memo/index.html)
 
-* [Cubic](https://github.com/thermotools/thermopack/wiki/Cubic-equations-of-state)
-* [PC-SAFT](https://github.com/thermotools/thermopack/wiki/PC-SAFT-equations-of-state)
-* [SAFT-VR Mie](https://github.com/thermotools/thermopack/wiki/SAFT-VR-Mie-equations-of-state)
-* [Ext. corresponding state](https://github.com/thermotools/thermopack/wiki/Extended_CSP-equations-of-state)
-* [Multiparamter EOS](https://github.com/thermotools/thermopack/wiki/Multiparameter-equations-of-state)
+  **Equations of state**
+  * [Cubic](https://github.com/thermotools/thermopack/wiki/Cubic-equations-of-state)
+  * [PC-SAFT](https://thermotools.github.io/thermopack/memo/pc-saft/pc_saft.pdf)
+  * [SAFT-VR Mie](https://thermotools.github.io/thermopack/memo/SAFT-VR-Mie/SAFT-VR-Mie.pdf)
+  * [Ext. corresponding state](https://thermotools.github.io/thermopack/memo/SPUNG/spungmemo.pdf)
+  * [Multiparamter EOS](https://thermotools.github.io/thermopack/memo/Multiparameter-equations-of-state)
 
-**Numerical methods**
-
-* [Critical point solver](https://github.com/thermotools/thermopack/tree/main/doc/memo/critical/critical.pdf)
-* [Isopleth phase envelopes](https://github.com/thermotools/thermopack/tree/main/doc/memo/envelopes/envelopes.pdf)
-* [Isobar and isotherm binary phase envelopes](https://github.com/thermotools/thermopack/tree/main/doc/memo/binaryXY/binaryXY.pdf)
-* [Flash calculation](https://github.com/thermotools/thermopack/tree/main/doc/memo/flash/flash.pdf)
+  **Numerical methods**
+  * [Critical point solver](https://thermotools.github.io/thermopack/memo/critical/critical.pdf)
+  * [Isopleth phase envelopes](https://thermotools.github.io/thermopack/memo/envelopes/envelopes.pdf)
+  * [Isobar and isotherm binary phase envelopes](https://thermotools.github.io/thermopack/memo/binaryXY/binaryXY.pdf)
+  * [Flash calculation](https://thermotools.github.io/thermopack/memo/flash/flash.pdf)
