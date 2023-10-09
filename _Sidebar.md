@@ -40,7 +40,7 @@
   * [PC-SAFT](https://thermotools.github.io/thermopack/memo/pc-saft/pc_saft.pdf)
   * [SAFT-VR Mie](https://thermotools.github.io/thermopack/memo/SAFT-VR-Mie/SAFT-VR-Mie.pdf)
   * [Ext. corresponding state](https://thermotools.github.io/thermopack/memo/SPUNG/spungmemo.pdf)
-  * [Multiparamter EOS](https://thermotools.github.io/thermopack/memo/Multiparameter-equations-of-state)
+  * [Multiparamter EOS](https://thermotools.github.io/thermopack/memo/index.html)
 
   **Numerical methods**
   * [Critical point solver](https://thermotools.github.io/thermopack/memo/critical/critical.pdf)
